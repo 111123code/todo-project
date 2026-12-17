@@ -1,8 +1,11 @@
 from django.db import models
+from django.conf import settings
+
 
 
 class Task(models.Model):
     STATUS_CHOICES = [
+
         ('new', 'Новая'),
         ('in_progress', 'В работе'),
         ('done', 'Готово'),
@@ -12,6 +15,8 @@ class Task(models.Model):
         ('medium', 'Средний'),
         ('high', 'Высокий'),
     ]
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE,
+                             verbose_name='Владелец', null=True, blank=True)
 
     title = models.CharField('Название', max_length=200)
     description = models.TextField('Описание', blank=True)

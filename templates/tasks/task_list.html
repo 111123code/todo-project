@@ -9,6 +9,20 @@
     <a href="?status=in_progress">В работе</a>
     <a href="?status=done">Готово</a>
 </div>
+<h2>Архив</h2>
+{% if archive %}
+    <ul>
+    {% for task in archive %}
+        <li>
+            {{ task.title }}
+            <span class="muted">({{ task.due_date }})</span>
+            <a href="{% url 'task_delete' task.id %}">удалить</a>
+        </li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>Пока пусто — выполненные задачи с прошедшей датой окажутся здесь.</p>
+{% endif %}
 
 {% for task in tasks %}
 <div class="card">

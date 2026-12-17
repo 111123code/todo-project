@@ -1,5 +1,6 @@
 from django.db import models
 
+
 class Task(models.Model):
     STATUS_CHOICES = [
         ('new', 'Новая'),
@@ -20,6 +21,8 @@ class Task(models.Model):
                                 choices=PRIORITY_CHOICES, default='medium')
     created_at = models.DateTimeField('Создано', auto_now_add=True)
     due_date = models.DateField('Срок', null=True, blank=True)
+    is_done = models.BooleanField(default=False)
+    is_archived = models.BooleanField('В архиве', default=False)
 
     class Meta:
         ordering = ['-created_at']

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<a class="btn" href="{% url 'task_create' %}">+ Новая задача</a>
+
+<div class="filter">
+    <a href="{% url 'task_list' %}">Все</a>
+    <a href="?status=new">Новые</a>
+    <a href="?status=in_progress">В работе</a>
+    <a href="?status=done">Готово</a>
+</div>
+
+{% for task in tasks %}
+<div class="card">
+    <strong>{{ task.title }}</strong>
+    <span class="badge {{ task.status }}">{{ task.get_status_display }}</span>
+    <span class="badge {{ task.priority }}">{{ task.get_priority_display }}</span>
+    {% if task.due_date %}<div class="muted">Срок: {{ task.due_date }}</div>{% endif %}
+    {% if task.description %}<p>{{ task.description }}</p>{% endif %}
+    <a class="btn" href="{% url 'task_edit' task.pk %}">Изменить</a>
+    <a class="btn danger" href="{% url 'task_delete' task.pk %}">Удалить</a>
+</div>
+{% empty %}
+<div class="card">Задач пока нет — самое время добавить первую!</div>
+{% endfor %}
+{% endblock %}

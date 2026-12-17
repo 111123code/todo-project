@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мои задачи</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f6fb; margin: 0; }
+        .container { max-width: 1200px; margin: 20px 0 20px 24px; }
+        h1 { color: #2c3e50; }
+        .card { background: #fff; border-radius: 12px; padding: 20px;
+                margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.07); }
+        .btn { display: inline-block; padding: 8px 16px; border-radius: 8px;
+               background: #4a76a8; color: #fff; text-decoration: none;
+               border: none; cursor: pointer; font-size: 14px; }
+        .btn.danger { background: #d9534f; }
+        .badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; color: #fff; }
+        .badge.new { background: #f0ad4e; }
+        .badge.in_progress { background: #5bc0de; }
+        .badge.done { background: #5cb85c; }
+        .badge.high { background: #d9534f; }
+        .badge.medium { background: #f0ad4e; }
+        .badge.low { background: #999; }
+        input, textarea, select {
+            width: 100%; padding: 8px; margin-bottom: 10px;
+            border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box;
+        }
+        .filter a { margin-right: 12px; color: #4a76a8; text-decoration: none; }
+        .muted { color: #888; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Мои задачи</h1>
+        <div style="display: flex; gap: 40px; padding: 40px;">
+
+  <div style="flex: 2; min-width: 600px;">
+    {% block content %}{% endblock %}
+  </div>
+
+  <div style="width: 320px;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Moscow_night_decorations.jpg/800px-Moscow_night_decorations.jpg"
+         alt="Москва"
+         style="width: 100%; border-radius: 8px;">
+    <h3 style="margin-top: 15px;">Календарь 2027</h3>
+        <!-- здесь код календаря -->
+  
+
+<table cellspacing="0" class="calendar">
+<tbody>
+	<tr>
+		<td class="month january"><h5 class="month january">Январь</h5>
+			<table cellspacing="0" class="month january"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 53">53</td>
+					<td class="day mo 53 otherday"> </td>
+					<td class="day tu 53 otherday"> </td>
+					<td class="day we 53 otherday"> </td>
+					<td class="day th 53 otherday"> </td>
+					<td class="day fr 53 holiday">1</td>
+					<td class="day sa 53 holiday">2</td>
+					<td class="day su 53 holiday">3</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 01">01</td>
+					<td class="day mo 01 holiday">4</td>
+					<td class="day tu 01 holiday">5</td>
+					<td class="day we 01 holiday">6</td>
+					<td class="day th 01 holiday">7</td>
+					<td class="day fr 01 holiday">8</td>
+					<td class="day sa 01">9</td>
+					<td class="day su 01">10</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 02">02</td>
+					<td class="day mo 02">11</td>
+					<td class="day tu 02">12</td>
+					<td class="day we 02">13</td>
+					<td class="day th 02">14</td>
+					<td class="day fr 02">15</td>
+					<td class="day sa 02">16</td>
+					<td class="day su 02">17</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 03">03</td>
+					<td class="day mo 03">18</td>
+					<td class="day tu 03">19</td>
+					<td class="day we 03">20</td>
+					<td class="day th 03">21</td>
+					<td class="day fr 03">22</td>
+					<td class="day sa 03">23</td>
+					<td class="day su 03">24</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 04">04</td>
+					<td class="day mo 04">25</td>
+					<td class="day tu 04">26</td>
+					<td class="day we 04">27</td>
+					<td class="day th 04">28</td>
+					<td class="day fr 04">29</td>
+					<td class="day sa 04">30</td>
+					<td class="day su 04">31</td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month february"><h5 class="month february">Февраль</h5>
+			<table cellspacing="0" class="month february"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 05">05</td>
+					<td class="day mo 05">1</td>
+					<td class="day tu 05">2</td>
+					<td class="day we 05">3</td>
+					<td class="day th 05">4</td>
+					<td class="day fr 05">5</td>
+					<td class="day sa 05">6</td>
+					<td class="day su 05">7</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 06">06</td>
+					<td class="day mo 06">8</td>
+					<td class="day tu 06">9</td>
+					<td class="day we 06">10</td>
+					<td class="day th 06">11</td>
+					<td class="day fr 06">12</td>
+					<td class="day sa 06">13</td>
+					<td class="day su 06">14</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 07">07</td>
+					<td class="day mo 07">15</td>
+					<td class="day tu 07">16</td>
+					<td class="day we 07">17</td>
+					<td class="day th 07">18</td>
+					<td class="day fr 07">19</td>
+					<td class="day sa 07">20</td>
+					<td class="day su 07">21</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 08">08</td>
+					<td class="day mo 08">22</td>
+					<td class="day tu 08 holiday">23</td>
+					<td class="day we 08">24</td>
+					<td class="day th 08">25</td>
+					<td class="day fr 08">26</td>
+					<td class="day sa 08">27</td>
+					<td class="day su 08">28</td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month march"><h5 class="month march">Март</h5>
+			<table cellspacing="0" class="month march"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 09">09</td>
+					<td class="day mo 09">1</td>
+					<td class="day tu 09">2</td>
+					<td class="day we 09">3</td>
+					<td class="day th 09">4</td>
+					<td class="day fr 09">5</td>
+					<td class="day sa 09">6</td>
+					<td class="day su 09">7</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 10">10</td>
+					<td class="day mo 10 holiday">8</td>
+					<td class="day tu 10">9</td>
+					<td class="day we 10">10</td>
+					<td class="day th 10">11</td>
+					<td class="day fr 10">12</td>
+					<td class="day sa 10">13</td>
+					<td class="day su 10">14</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 11">11</td>
+					<td class="day mo 11">15</td>
+					<td class="day tu 11">16</td>
+					<td class="day we 11">17</td>
+					<td class="day th 11">18</td>
+					<td class="day fr 11">19</td>
+					<td class="day sa 11">20</td>
+					<td class="day su 11">21</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 12">12</td>
+					<td class="day mo 12">22</td>
+					<td class="day tu 12">23</td>
+					<td class="day we 12">24</td>
+					<td class="day th 12">25</td>
+					<td class="day fr 12">26</td>
+					<td class="day sa 12">27</td>
+					<td class="day su 12">28</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 13">13</td>
+					<td class="day mo 13">29</td>
+					<td class="day tu 13">30</td>
+					<td class="day we 13">31</td>
+					<td class="day th 13 otherday"> </td>
+					<td class="day fr 13 otherday"> </td>
+					<td class="day sa 13 otherday"> </td>
+					<td class="day su 13 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+	</tr>
+	<tr>
+		<td class="month april"><h5 class="month april">Апрель</h5>
+			<table cellspacing="0" class="month april"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 13">13</td>
+					<td class="day mo 13 otherday"> </td>
+					<td class="day tu 13 otherday"> </td>
+					<td class="day we 13 otherday"> </td>
+					<td class="day th 13">1</td>
+					<td class="day fr 13">2</td>
+					<td class="day sa 13">3</td>
+					<td class="day su 13">4</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 14">14</td>
+					<td class="day mo 14">5</td>
+					<td class="day tu 14">6</td>
+					<td class="day we 14">7</td>
+					<td class="day th 14">8</td>
+					<td class="day fr 14">9</td>
+					<td class="day sa 14">10</td>
+					<td class="day su 14">11</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 15">15</td>
+					<td class="day mo 15">12</td>
+					<td class="day tu 15">13</td>
+					<td class="day we 15">14</td>
+					<td class="day th 15">15</td>
+					<td class="day fr 15">16</td>
+					<td class="day sa 15">17</td>
+					<td class="day su 15">18</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 16">16</td>
+					<td class="day mo 16">19</td>
+					<td class="day tu 16">20</td>
+					<td class="day we 16">21</td>
+					<td class="day th 16">22</td>
+					<td class="day fr 16">23</td>
+					<td class="day sa 16">24</td>
+					<td class="day su 16">25</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 17">17</td>
+					<td class="day mo 17">26</td>
+					<td class="day tu 17">27</td>
+					<td class="day we 17">28</td>
+					<td class="day th 17">29</td>
+					<td class="day fr 17">30</td>
+					<td class="day sa 17 otherday"> </td>
+					<td class="day su 17 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month may"><h5 class="month may">Май</h5>
+			<table cellspacing="0" class="month may"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 17">17</td>
+					<td class="day mo 17 otherday"> </td>
+					<td class="day tu 17 otherday"> </td>
+					<td class="day we 17 otherday"> </td>
+					<td class="day th 17 otherday"> </td>
+					<td class="day fr 17 otherday"> </td>
+					<td class="day sa 17 holiday">1</td>
+					<td class="day su 17">2</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 18">18</td>
+					<td class="day mo 18">3</td>
+					<td class="day tu 18">4</td>
+					<td class="day we 18">5</td>
+					<td class="day th 18">6</td>
+					<td class="day fr 18">7</td>
+					<td class="day sa 18">8</td>
+					<td class="day su 18 holiday">9</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 19">19</td>
+					<td class="day mo 19">10</td>
+					<td class="day tu 19">11</td>
+					<td class="day we 19">12</td>
+					<td class="day th 19">13</td>
+					<td class="day fr 19">14</td>
+					<td class="day sa 19">15</td>
+					<td class="day su 19">16</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 20">20</td>
+					<td class="day mo 20">17</td>
+					<td class="day tu 20">18</td>
+					<td class="day we 20">19</td>
+					<td class="day th 20">20</td>
+					<td class="day fr 20">21</td>
+					<td class="day sa 20">22</td>
+					<td class="day su 20">23</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 21">21</td>
+					<td class="day mo 21">24</td>
+					<td class="day tu 21">25</td>
+					<td class="day we 21">26</td>
+					<td class="day th 21">27</td>
+					<td class="day fr 21">28</td>
+					<td class="day sa 21">29</td>
+					<td class="day su 21">30</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 22">22</td>
+					<td class="day mo 22">31</td>
+					<td class="day tu 22 otherday"> </td>
+					<td class="day we 22 otherday"> </td>
+					<td class="day th 22 otherday"> </td>
+					<td class="day fr 22 otherday"> </td>
+					<td class="day sa 22 otherday"> </td>
+					<td class="day su 22 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month june"><h5 class="month june">Июнь</h5>
+			<table cellspacing="0" class="month june"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 22">22</td>
+					<td class="day mo 22 otherday"> </td>
+					<td class="day tu 22">1</td>
+					<td class="day we 22">2</td>
+					<td class="day th 22">3</td>
+					<td class="day fr 22">4</td>
+					<td class="day sa 22">5</td>
+					<td class="day su 22">6</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 23">23</td>
+					<td class="day mo 23">7</td>
+					<td class="day tu 23">8</td>
+					<td class="day we 23">9</td>
+					<td class="day th 23">10</td>
+					<td class="day fr 23">11</td>
+					<td class="day sa 23 holiday">12</td>
+					<td class="day su 23">13</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 24">24</td>
+					<td class="day mo 24">14</td>
+					<td class="day tu 24">15</td>
+					<td class="day we 24">16</td>
+					<td class="day th 24">17</td>
+					<td class="day fr 24">18</td>
+					<td class="day sa 24">19</td>
+					<td class="day su 24">20</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 25">25</td>
+					<td class="day mo 25">21</td>
+					<td class="day tu 25">22</td>
+					<td class="day we 25">23</td>
+					<td class="day th 25">24</td>
+					<td class="day fr 25">25</td>
+					<td class="day sa 25">26</td>
+					<td class="day su 25">27</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 26">26</td>
+					<td class="day mo 26">28</td>
+					<td class="day tu 26">29</td>
+					<td class="day we 26">30</td>
+					<td class="day th 26 otherday"> </td>
+					<td class="day fr 26 otherday"> </td>
+					<td class="day sa 26 otherday"> </td>
+					<td class="day su 26 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+	</tr>
+	<tr>
+		<td class="month july"><h5 class="month july">Июль</h5>
+			<table cellspacing="0" class="month july"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 26">26</td>
+					<td class="day mo 26 otherday"> </td>
+					<td class="day tu 26 otherday"> </td>
+					<td class="day we 26 otherday"> </td>
+					<td class="day th 26">1</td>
+					<td class="day fr 26">2</td>
+					<td class="day sa 26">3</td>
+					<td class="day su 26">4</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 27">27</td>
+					<td class="day mo 27">5</td>
+					<td class="day tu 27">6</td>
+					<td class="day we 27">7</td>
+					<td class="day th 27">8</td>
+					<td class="day fr 27">9</td>
+					<td class="day sa 27">10</td>
+					<td class="day su 27">11</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 28">28</td>
+					<td class="day mo 28">12</td>
+					<td class="day tu 28">13</td>
+					<td class="day we 28">14</td>
+					<td class="day th 28">15</td>
+					<td class="day fr 28">16</td>
+					<td class="day sa 28">17</td>
+					<td class="day su 28">18</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 29">29</td>
+					<td class="day mo 29">19</td>
+					<td class="day tu 29">20</td>
+					<td class="day we 29">21</td>
+					<td class="day th 29">22</td>
+					<td class="day fr 29">23</td>
+					<td class="day sa 29">24</td>
+					<td class="day su 29">25</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 30">30</td>
+					<td class="day mo 30">26</td>
+					<td class="day tu 30">27</td>
+					<td class="day we 30">28</td>
+					<td class="day th 30">29</td>
+					<td class="day fr 30">30</td>
+					<td class="day sa 30">31</td>
+					<td class="day su 30 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month august"><h5 class="month august">Август</h5>
+			<table cellspacing="0" class="month august"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 30">30</td>
+					<td class="day mo 30 otherday"> </td>
+					<td class="day tu 30 otherday"> </td>
+					<td class="day we 30 otherday"> </td>
+					<td class="day th 30 otherday"> </td>
+					<td class="day fr 30 otherday"> </td>
+					<td class="day sa 30 otherday"> </td>
+					<td class="day su 30">1</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 31">31</td>
+					<td class="day mo 31">2</td>
+					<td class="day tu 31">3</td>
+					<td class="day we 31">4</td>
+					<td class="day th 31">5</td>
+					<td class="day fr 31">6</td>
+					<td class="day sa 31">7</td>
+					<td class="day su 31">8</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 32">32</td>
+					<td class="day mo 32">9</td>
+					<td class="day tu 32">10</td>
+					<td class="day we 32">11</td>
+					<td class="day th 32">12</td>
+					<td class="day fr 32">13</td>
+					<td class="day sa 32">14</td>
+					<td class="day su 32">15</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 33">33</td>
+					<td class="day mo 33">16</td>
+					<td class="day tu 33">17</td>
+					<td class="day we 33">18</td>
+					<td class="day th 33">19</td>
+					<td class="day fr 33">20</td>
+					<td class="day sa 33">21</td>
+					<td class="day su 33">22</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 34">34</td>
+					<td class="day mo 34">23</td>
+					<td class="day tu 34">24</td>
+					<td class="day we 34">25</td>
+					<td class="day th 34">26</td>
+					<td class="day fr 34">27</td>
+					<td class="day sa 34">28</td>
+					<td class="day su 34">29</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 35">35</td>
+					<td class="day mo 35">30</td>
+					<td class="day tu 35">31</td>
+					<td class="day we 35 otherday"> </td>
+					<td class="day th 35 otherday"> </td>
+					<td class="day fr 35 otherday"> </td>
+					<td class="day sa 35 otherday"> </td>
+					<td class="day su 35 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month september"><h5 class="month september">Сентябрь</h5>
+			<table cellspacing="0" class="month september"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 35">35</td>
+					<td class="day mo 35 otherday"> </td>
+					<td class="day tu 35 otherday"> </td>
+					<td class="day we 35">1</td>
+					<td class="day th 35">2</td>
+					<td class="day fr 35">3</td>
+					<td class="day sa 35">4</td>
+					<td class="day su 35">5</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 36">36</td>
+					<td class="day mo 36">6</td>
+					<td class="day tu 36">7</td>
+					<td class="day we 36">8</td>
+					<td class="day th 36">9</td>
+					<td class="day fr 36">10</td>
+					<td class="day sa 36">11</td>
+					<td class="day su 36">12</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 37">37</td>
+					<td class="day mo 37">13</td>
+					<td class="day tu 37">14</td>
+					<td class="day we 37">15</td>
+					<td class="day th 37">16</td>
+					<td class="day fr 37">17</td>
+					<td class="day sa 37">18</td>
+					<td class="day su 37">19</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 38">38</td>
+					<td class="day mo 38">20</td>
+					<td class="day tu 38">21</td>
+					<td class="day we 38">22</td>
+					<td class="day th 38">23</td>
+					<td class="day fr 38">24</td>
+					<td class="day sa 38">25</td>
+					<td class="day su 38">26</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 39">39</td>
+					<td class="day mo 39">27</td>
+					<td class="day tu 39">28</td>
+					<td class="day we 39">29</td>
+					<td class="day th 39">30</td>
+					<td class="day fr 39 otherday"> </td>
+					<td class="day sa 39 otherday"> </td>
+					<td class="day su 39 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+	</tr>
+	<tr>
+		<td class="month october"><h5 class="month october">Октябрь</h5>
+			<table cellspacing="0" class="month october"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 39">39</td>
+					<td class="day mo 39 otherday"> </td>
+					<td class="day tu 39 otherday"> </td>
+					<td class="day we 39 otherday"> </td>
+					<td class="day th 39 otherday"> </td>
+					<td class="day fr 39">1</td>
+					<td class="day sa 39">2</td>
+					<td class="day su 39">3</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 40">40</td>
+					<td class="day mo 40">4</td>
+					<td class="day tu 40">5</td>
+					<td class="day we 40">6</td>
+					<td class="day th 40">7</td>
+					<td class="day fr 40">8</td>
+					<td class="day sa 40">9</td>
+					<td class="day su 40">10</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 41">41</td>
+					<td class="day mo 41">11</td>
+					<td class="day tu 41">12</td>
+					<td class="day we 41">13</td>
+					<td class="day th 41">14</td>
+					<td class="day fr 41">15</td>
+					<td class="day sa 41">16</td>
+					<td class="day su 41">17</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 42">42</td>
+					<td class="day mo 42">18</td>
+					<td class="day tu 42">19</td>
+					<td class="day we 42">20</td>
+					<td class="day th 42">21</td>
+					<td class="day fr 42">22</td>
+					<td class="day sa 42">23</td>
+					<td class="day su 42">24</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 43">43</td>
+					<td class="day mo 43">25</td>
+					<td class="day tu 43">26</td>
+					<td class="day we 43">27</td>
+					<td class="day th 43">28</td>
+					<td class="day fr 43">29</td>
+					<td class="day sa 43">30</td>
+					<td class="day su 43">31</td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month november"><h5 class="month november">Ноябрь</h5>
+			<table cellspacing="0" class="month november"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 44">44</td>
+					<td class="day mo 44">1</td>
+					<td class="day tu 44">2</td>
+					<td class="day we 44">3</td>
+					<td class="day th 44 holiday">4</td>
+					<td class="day fr 44">5</td>
+					<td class="day sa 44">6</td>
+					<td class="day su 44">7</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 45">45</td>
+					<td class="day mo 45">8</td>
+					<td class="day tu 45">9</td>
+					<td class="day we 45">10</td>
+					<td class="day th 45">11</td>
+					<td class="day fr 45">12</td>
+					<td class="day sa 45">13</td>
+					<td class="day su 45">14</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 46">46</td>
+					<td class="day mo 46">15</td>
+					<td class="day tu 46">16</td>
+					<td class="day we 46">17</td>
+					<td class="day th 46">18</td>
+					<td class="day fr 46">19</td>
+					<td class="day sa 46">20</td>
+					<td class="day su 46">21</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 47">47</td>
+					<td class="day mo 47">22</td>
+					<td class="day tu 47">23</td>
+					<td class="day we 47">24</td>
+					<td class="day th 47">25</td>
+					<td class="day fr 47">26</td>
+					<td class="day sa 47">27</td>
+					<td class="day su 47">28</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 48">48</td>
+					<td class="day mo 48">29</td>
+					<td class="day tu 48">30</td>
+					<td class="day we 48 otherday"> </td>
+					<td class="day th 48 otherday"> </td>
+					<td class="day fr 48 otherday"> </td>
+					<td class="day sa 48 otherday"> </td>
+					<td class="day su 48 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+		<td class="month december"><h5 class="month december">Декабрь</h5>
+			<table cellspacing="0" class="month december"><tbody>
+				<tr>
+					<td class="weeknumber 00"> </td>
+					<td class="weekday mo 00">ПН</td>
+					<td class="weekday tu 00">ВТ</td>
+					<td class="weekday we 00">СР</td>
+					<td class="weekday th 00">ЧТ</td>
+					<td class="weekday fr 00">ПТ</td>
+					<td class="weekday sa 00">СБ</td>
+					<td class="weekday su 00">ВС</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 48">48</td>
+					<td class="day mo 48 otherday"> </td>
+					<td class="day tu 48 otherday"> </td>
+					<td class="day we 48">1</td>
+					<td class="day th 48">2</td>
+					<td class="day fr 48">3</td>
+					<td class="day sa 48">4</td>
+					<td class="day su 48">5</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 49">49</td>
+					<td class="day mo 49">6</td>
+					<td class="day tu 49">7</td>
+					<td class="day we 49">8</td>
+					<td class="day th 49">9</td>
+					<td class="day fr 49">10</td>
+					<td class="day sa 49">11</td>
+					<td class="day su 49">12</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 50">50</td>
+					<td class="day mo 50">13</td>
+					<td class="day tu 50">14</td>
+					<td class="day we 50">15</td>
+					<td class="day th 50">16</td>
+					<td class="day fr 50">17</td>
+					<td class="day sa 50">18</td>
+					<td class="day su 50">19</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 51">51</td>
+					<td class="day mo 51">20</td>
+					<td class="day tu 51">21</td>
+					<td class="day we 51">22</td>
+					<td class="day th 51">23</td>
+					<td class="day fr 51">24</td>
+					<td class="day sa 51">25</td>
+					<td class="day su 51">26</td>
+				</tr>
+				<tr>
+					<td class="weeknumber 52">52</td>
+					<td class="day mo 52">27</td>
+					<td class="day tu 52">28</td>
+					<td class="day we 52">29</td>
+					<td class="day th 52">30</td>
+					<td class="day fr 52">31</td>
+					<td class="day sa 52 otherday"> </td>
+					<td class="day su 52 otherday"> </td>
+				</tr>
+			</tbody></table>
+		</td>
+	</tr>
+
+</tbody>
+</table>
+
+  </div>
+
+</div>
+
+</body>
+</html>
